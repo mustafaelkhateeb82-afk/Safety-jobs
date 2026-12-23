@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>وظايف السلامة</title>
+<meta name="theme-color" content="#141414">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141414'/%3E%3Cpath d='M9 22V10h5.5a4 4 0 0 1 0 8H12' stroke='%23ffc20e' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#f4f5f6;--card:#fff;--ink:#141414;--mut:#6b7280;--line:#e3e5e8;--acc:#ffc20e;--dark:#141414;--ok:#0f7a4d;--warn:#b45309}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:'Segoe UI',Tahoma,'Noto Kufi Arabic',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5;padding-bottom:40px}
+header{background:var(--dark);color:#fff;padding:15px 16px 0;position:sticky;top:0;z-index:20;box-shadow:0 2px 12px rgba(0,0,0,.16)}
+.htop{display:flex;align-items:center;gap:10px}
+.logo{width:34px;height:34px;border-radius:9px;background:var(--acc);display:grid;place-items:center;font-weight:800;color:#141414;font-size:17px;flex:0 0 auto}
+h1{font-size:19px;font-weight:800;letter-spacing:-.2px}
+.sub{font-size:11.5px;color:#a9b0b8;margin-top:1px}
+.searchwrap{margin-top:11px;position:relative}
+input[type=search]{width:100%;padding:11px 38px 11px 14px;border-radius:11px;border:1px solid #2c2f33;background:#1e2124;color:#fff;font-size:14.5px;font-family:inherit;outline:none}
+input[type=search]::placeholder{color:#7b838c}
+input[type=search]:focus{border-color:var(--acc)}
+.sicon{position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);color:#7b838c;font-size:15px}
+.rowlab{font-size:10.5px;color:#7b838c;padding:9px 16px 0;font-weight:700;letter-spacing:.3px}
+.chips{display:flex;gap:7px;overflow-x:auto;padding:6px 16px 0;scrollbar-width:none}
+.chips:last-of-type{padding-bottom:11px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;padding:6px 12px;border-radius:999px;border:1px solid #33383d;background:transparent;color:#c7ccd1;font-size:12.5px;font-family:inherit;cursor:pointer;white-space:nowrap;transition:.15s}
+.chip[aria-pressed=true]{background:var(--acc);color:#141414;border-color:var(--acc);font-weight:700}
+.tools{display:flex;gap:8px;padding:10px 16px 0;align-items:center;flex-wrap:wrap}
+select{flex:1;min-width:130px;padding:8px 10px;border-radius:9px;border:1px solid var(--line);background:#fff;font-family:inherit;font-size:12.5px;color:#141414}
+.tbtn{padding:8px 12px;border-radius:9px;border:1px solid var(--line);background:#fff;font-family:inherit;font-size:12.5px;cursor:pointer;font-weight:700;color:#141414}
+.tbtn[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.bar{padding:12px 16px 4px;font-size:12px;color:var(--mut);display:flex;justify-content:space-between;align-items:center}
+.list{padding:6px 12px 0;display:grid;gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;display:block;text-decoration:none;color:inherit;position:relative}
+.ct{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.jt{font-weight:800;font-size:15.5px;line-height:1.35;padding-inline-end:26px}
+.co{font-size:13px;color:#374151;margin-top:3px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:11px;padding:2.5px 8px;border-radius:7px;background:#f0f1f3;color:#4b5563;white-space:nowrap}
+.tag.loc{background:#eef4ff;color:#1e4e8c;white-space:normal;line-height:1.35;max-width:100%}
+.tag.fit{background:#e8f6ef;color:var(--ok);font-weight:700}
+.tag.hi{background:#fdf0e6;color:var(--warn)}
+.req{font-size:12px;color:var(--mut);margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);line-height:1.5}
+.go{position:absolute;inset-inline-start:14px;bottom:12px;font-size:12px;font-weight:800;color:#141414;background:var(--acc);padding:6px 11px;border-radius:9px}
+.save{position:absolute;inset-inline-end:10px;top:10px;width:30px;height:30px;border:none;background:transparent;font-size:17px;cursor:pointer;color:#c3c8ce;line-height:1}
+.save[aria-pressed=true]{color:#f59e0b}
+.card{padding-bottom:44px}
+.empty{text-align:center;padding:60px 24px;color:var(--mut);font-size:14px}
+.foot{text-align:center;font-size:11px;color:#9aa1a9;padding:22px 16px 0;line-height:1.7}
+</style>
+</head>
+<body>
+<header>
+  <div class="htop">
+    <div class="logo">و</div>
+    <div>
+      <h1>وظايف السلامة</h1>
+      <div class="sub" id="sub">…</div>
+    </div>
+  </div>
+  <div class="searchwrap">
+    <input id="q" type="search" placeholder="ابحث باسم الشركة أو الوظيفة أو المدينة" autocomplete="off">
+    <span class="sicon">⌕</span>
+  </div>
+  <div class="rowlab">البلد</div>
+  <div class="chips" id="chipsCountry"></div>
+  <div class="rowlab">نوع الشغل</div>
+  <div class="chips" id="chipsSector"></div>
+</header>
+<div class="tools">
+  <select id="sort">
+    <option value="best">الأنسب ليك الأول</option>
+    <option value="new">الأحدث الأول</option>
+    <option value="az">أبجديًا</option>
+  </select>
+  <button class="tbtn" id="fitBtn">يناسب خبرتك</button>
+  <button class="tbtn" id="savedBtn">المحفوظة</button>
+</div>
+<div class="bar"><span id="count"></span><span id="reset" style="cursor:pointer;font-weight:700;color:#141414"></span></div>
+<div class="list" id="list"></div>
+<div class="foot" id="foot"></div>
+<script>
+const JOBS = [{"title": "HSE Specialist", "company": "Confidential Company", "city": "10th of Ramadan City, Sharqia", "country": "مصر", "sector": "مصنع", "level": "strong", "fits": true, "days": 9, "postedAr": "من 9 أيام", "url": "https://wuzzuf.net/jobs/p/uomvmh8c6aje-health-safety-specialist-hse-specialist-sharqia-egypt", "req": "2+ yrs factory/industrial HSE; engineering or science degree; OSHA and/or IOSH preferred, not required", "needsNebosh": false}, {"title": "HSE Engineer", "company": "TEPCO S.A.E.", "city": "6th of October City, Giza", "country": "مصر", "sector": "مصنع", "level": "strong", "fits": true, "days": 22, "postedAr": "من 3 أسابيع", "url": "https://wuzzuf.net/jobs/p/oytdo9q8jilk-hse-engineer-tepco-s-a-e-giza-egypt", "req": "2-4 yrs; electrical panel manufacturing (assembly, wiring, testing, metal fabrication); electrical-safety focus", "needsNebosh": false}, {"title": "HSE Specialist", "company": "Confidential Company", "city": "10th of Ramadan City, Sharqia", "country": "مصر", "sector": "مصنع", "level": "strong", "fits": true, "days": 27, "postedAr": "من 4 أسابيع", "url": "https://wuzzuf.net/jobs/p/tocxcsoodr2k-hse-specialist-sharqia-egypt", "req": "1-2 yrs, entry level; PPE, fire protection and inspection duties on a factory floor", "needsNebosh": false}, {"title": "HSE Supervisor / Safety Supervisor", "company": "Al Kayan Eco", "city": "6th of October City, Giza", "country": "مصر", "sector": "إنشاءات", "level": "strong", "fits": true, "days": 30, "postedAr": "من 4 أسابيع", "url": "https://wuzzuf.net/jobs/p/vlbnlak0qddm-hse-supervisor-safety-supervisor-al-kayan-eco-giza-egypt", "req": "1-3 yrs; construction and finishing projects; scaffolding, work at height, hot work, temporary electrics", "needsNebosh": false}, {"title": "HSE Supervisor", "company": "Suez Canal Container Terminal", "city": "Port Fuad, Port Said", "country": "مصر", "sector": "موانئ", "level": "caveat", "fits": true, "days": 23, "postedAr": "من 3 أسابيع", "url": "https://wuzzuf.net/jobs/p/ifh2rhllshgr-hse-supervisor-suez-canal-container-terminal-port-said-egypt", "req": "1-6 yrs port/terminal inspections; asks Egyptian NIOSH basic safety training and age 28 or under (he is 26)", "needsNebosh": false}, {"title": "EHS Supervisor", "company": "Confidential Company", "city": "Suez", "country": "مصر", "sector": "مصنع", "level": "caveat", "fits": true, "days": 30, "postedAr": "من 4 أسابيع", "url": "https://wuzzuf.net/jobs/p/vaadawlodkxf-ehs-supervisor-suez-egypt", "req": "1-3 yrs; valid occupational safety certification; must live in Suez", "needsNebosh": false}, {"title": "HSE Officer - Chemical Additives Industry", "company": "Confidential Company", "city": "6th of October City, Giza", "country": "مصر", "sector": "كيماويات", "level": "stretch", "fits": false, "days": 10, "postedAr": "من 10 أيام", "url": "https://wuzzuf.net/jobs/p/srr6v5daxfrt-hse-officer-chemical-additives-industry-giza-egypt", "req": "3-7 yrs industrial/chemical HSE; Egyptian Labour Law and IFC standards", "needsNebosh": false}, {"title": "HSE Specialist", "company": "GREENLINER", "city": "10th of Ramadan City, Sharqia", "country": "مصر", "sector": "ورق", "level": "stretch", "fits": false, "days": 16, "postedAr": "من 2 أسابيع", "url": "https://wuzzuf.net/jobs/p/ctfeynlfnf7l-hse-specialist-greenliner-sharqia-egypt", "req": "3-5 yrs; paper/pulp manufacturing; HIRA, JSA, statutory registers, Ministry of Environment compliance", "needsNebosh": false}, {"title": "HSE Specialist", "company": "Print4Pack", "city": "6th of October City, Giza", "country": "مصر", "sector": "تغليف", "level": "stretch", "fits": false, "days": 30, "postedAr": "من 4 أسابيع", "url": "https://wuzzuf.net/jobs/p/vdtngubuv7xh-hse-specialist-print4pack-giza-egypt", "req": "3-5 yrs manufacturing/packaging/FMCG; chemical handling and labelling; internal and external audits", "needsNebosh": false}, {"title": "Senior HSE Specialist", "company": "Koning Food Industries", "city": "10th of Ramadan City, Sharqia", "country": "مصر", "sector": "أغذية", "level": "stretch", "fits": false, "days": 24, "postedAr": "من 3 أسابيع", "url": "https://wuzzuf.net/jobs/p/jiejwhlr9yhq-senior-hse-specialist-koning-food-industries-sharqia-egypt", "req": "3-5 yrs FMCG/manufacturing; inspections, incident investigation, toolbox talks", "needsNebosh": false}, {"title": "Safety Executive", "company": "Talaat Moustafa Group", "city": "Madinaty, Cairo", "country": "مصر", "sector": "مرافق وتجزئة", "level": "stretch", "fits": false, "days": 8, "postedAr": "من 8 أيام", "url": "https://wuzzuf.net/jobs/p/t8qh6e1srwon-safety-executive-talaat-moustafa-group-cairo-egypt", "req": "3-7 yrs; facilities/retail-restaurant safety; permit to work, fire systems, ANSUL", "needsNebosh": false}, {"title": "HSE Executive / Officer", "company": "Al Gawda Transportation Solutions", "city": "10th of Ramadan City, Cairo", "country": "مصر", "sector": "نقل", "level": "stretch", "fits": false, "days": 19, "postedAr": "من 3 أسابيع", "url": "https://wuzzuf.net/jobs/p/ikdwrrk74rzj-hse-executive-officer-algawda-for-internal-travels-cairo-egypt", "req": "3-5 yrs HSE plus 2 yrs in role; ISO 39001 road traffic safety; transport fleet", "needsNebosh": false}, {"title": "HSE Supervisor", "company": "SAVOLA", "city": "Ameria, Alexandria", "country": "مصر", "sector": "مصنع", "level": "senior", "fits": false, "days": 8, "postedAr": "من 8 أيام", "url": "https://wuzzuf.net/jobs/p/erkiqnkbtowk-hse-supervisor-savola-alexandria-egypt", "req": "5-7 yrs FMCG factory; risk assessment, management of change, work permits, safety gap analysis", "needsNebosh": false}, {"title": "HSE Lead", "company": "Fine Hygienic Holding", "city": "6th of October City, Giza", "country": "مصر", "sector": "مصنع", "level": "senior", "fits": false, "days": 8, "postedAr": "من 8 أيام", "url": "https://wuzzuf.net/jobs/p/dbuagqrtnguq-hse-lead-fine-hygienic-holding-giza-egypt", "req": "5+ yrs safety engineering; engineering degree; accident investigation and HS&E training", "needsNebosh": false}, {"title": "Licensing & HSE Section Head", "company": "B.TECH", "city": "New Cairo, Cairo", "country": "مصر", "sector": "مرافق وتجزئة", "level": "senior", "fits": false, "days": 1, "postedAr": "امبارح", "url": "https://wuzzuf.net/jobs/p/xai0uahccdmc-licensing-hse-section-head-b-tech-cairo-egypt", "req": "4+ yrs; industrial safety plans, licensing, fire-system contracts; section-head level", "needsNebosh": false}, {"title": "Assistant Quality & Safety Controller", "company": "AW Rostamani Holdings LLC", "city": "Dubai", "country": "الإمارات", "sector": "موقع", "level": "strong", "fits": true, "days": 0, "postedAr": "النهاردة", "url": "https://www.naukrigulf.com/assistant-quality-safety-controller-jobs-in-dubai-uae-in-aw-rostamani-holdings-co-llc-1-to-2-years-n-cd-42127-jid-261126000249", "req": "1-2 yrs in manufacturing or packaging; diploma/degree; no safety certificate required", "needsNebosh": false}, {"title": "Assistant HSE Officer", "company": "ML Manpower LLC - O.P.C", "city": "Abu Dhabi", "country": "الإمارات", "sector": "إنشاءات", "level": "strong", "fits": true, "days": 6, "postedAr": "من 6 أيام", "url": "https://www.naukrigulf.com/assistant-hse-officer-jobs-in-abu-dhabi-uae-in-ml-manpower-llc-o-p-c-1-to-5-years-n-cd-247822-jid-171226000093", "req": "1-5 yrs site HSE support in construction or industrial; HSE qualification preferred, not mandatory", "needsNebosh": false}, {"title": "Safety Officer", "company": "AARE KEM Electricity Transmission Works LLC", "city": "Abu Dhabi, Dubai, Ajman", "country": "الإمارات", "sector": "طاقة", "level": "strong", "fits": true, "days": 30, "postedAr": "من 4 أسابيع", "url": "https://www.naukrigulf.com/safety-officer-jobs-in-abu-dhabi-uae-in-aare-kem-electricity-transmission-works-l-l-c-1-to-3-years-n-cd-382849-jid-231126000201", "req": "1-3 yrs; NEBOSH IGC or IOSH preferred and fresh graduates with HSE internship accepted; first aid; remote sites", "needsNebosh": false}, {"title": "Health & Safety Officer", "company": "Marriott International", "city": "Dubai", "country": "الإمارات", "sector": "فنادق", "level": "strong", "fits": true, "days": 0, "postedAr": "النهاردة", "url": "https://www.naukrigulf.com/health-safety-officer-jobs-in-dubai-uae-in-marriott-international-2-to-7-years-n-cd-10000212-jid-171226501057", "req": "2+ yrs related work; no licence or certification required; hotel property safety", "needsNebosh": false}, {"title": "Safety Officer", "company": "Aura Veritas Co", "city": "Al Madina Al Munawarah", "country": "السعودية", "sector": "موقع", "level": "strong", "fits": true, "days": 22, "postedAr": "من 3 أسابيع", "url": "https://www.naukrigulf.com/safety-officer-jobs-in-al-madina-al-munawarah-saudi-arabia-in-aura-veritas-co-1-to-6-years-n-cd-50000695-jid-011226500167", "req": "1-6 yrs; HSE management and risk assessment; any graduation; no certificate specified", "needsNebosh": false}, {"title": "HSE Coordinator", "company": "Parsons Corporation", "city": "Riyadh", "country": "السعودية", "sector": "إنشاءات", "level": "strong", "fits": true, "days": 0, "postedAr": "النهاردة", "url": "https://www.naukrigulf.com/hse-coordinator-jobs-in-riyadh-saudi-arabia-in-parsons-corporation-2-to-7-years-n-cd-10003462-jid-091226500941", "req": "2+ yrs HSE coordination; degree or diploma in occupational health and safety; construction and infrastructure", "needsNebosh": false}, {"title": "HSE Officer (Container Terminal)", "company": "Associated Engineering Trading & Contracting (AETC)", "city": "Doha", "country": "قطر", "sector": "موانئ", "level": "strong", "fits": true, "days": 30, "postedAr": "من 4 أسابيع", "url": "https://www.naukrigulf.com/hse-officer-jobs-in-doha-qatar-in-associated-engineering-trading-contracting-w-l-l-0-to-5-years-n-cd-20010126-jid-231126500052", "req": "0-5 yrs, 5 vacancies; recent container terminal or port experience required", "needsNebosh": false}, {"title": "Safety Engineer", "company": "Arvind Human Resources", "city": "Al Kuwait", "country": "الكويت", "sector": "إنشاءات", "level": "strong", "fits": true, "days": 0, "postedAr": "النهاردة", "url": "https://www.naukrigulf.com/safety-engineer-jobs-in-al-kuwait-kuwait-in-arvind-human-resources-0-to-5-years-n-cd-20010126-jid-171226500385", "req": "0-5 yrs, 4 vacancies; B.Tech/engineering degree; construction and infrastructure HSE", "needsNebosh": false}, {"title": "Safety Officer", "company": "Euro Gulf Safety Consultant", "city": "Dubai", "country": "الإمارات", "sector": "موقع", "level": "stretch", "fits": false, "days": 0, "postedAr": "النهاردة", "url": "https://www.naukrigulf.com/safety-officer-jobs-in-dubai-uae-in-euro-gulf-safety-consultant-0-to-5-years-n-cd-20010126-jid-211226500176", "req": "0-5 yrs but a Level 3/6 HSE course is mandatory (NEBOSH, NVQ or IOSH)", "needsNebosh": false}, {"title": "Safety Officer", "company": "High Star Contracting (L.L.C)", "city": "Dubai", "country": "الإمارات", "sector": "إنشاءات", "level": "stretch", "fits": false, "days": 43, "postedAr": "من 6 أسابيع", "url": "https://www.naukrigulf.com/safety-officer-jobs-in-dubai-uae-in-high-star-contracting-2-to-5-years-n-cd-106062-jid-101126000074", "req": "2-5 yrs (profile text asks 3-5); NEBOSH, OSHA or ISO 45001 certificates; construction or manufacturing", "needsNebosh": false}, {"title": "Health & Safety Officer (HSE)", "company": "Brothers Gas Bottling and Distribution Co LLC", "city": "Dubai, Abu Dhabi", "country": "الإمارات", "sector": "بترول وغاز", "level": "stretch", "fits": false, "days": 28, "postedAr": "من 4 أسابيع", "url": "https://www.naukrigulf.com/health-safety-officer-jobs-in-dubai-uae-in-brothers-gas-bottling-and-distribution-co-llc-1-to-3-years-n-cd-120945-jid-251126000273", "req": "1-3 yrs in oil and gas installation; NEBOSH and IOSH both mandatory; engineering degree", "needsNebosh": false}, {"title": "Safety Officer", "company": "Future Contracting Co. LLC", "city": "Dubai", "country": "الإمارات", "sector": "إنشاءات", "level": "stretch", "fits": false, "days": 40, "postedAr": "من 6 أسابيع", "url": "https://www.naukrigulf.com/safety-officer-jobs-in-dubai-uae-in-future-contracting-co-llc-1-to-3-years-n-cd-382963-jid-131126000117", "req": "1-3 yrs (profile asks minimum 3); NEBOSH IGC plus fire and safety diploma; building construction", "needsNebosh": false}, {"title": "HSE Inspector", "company": "Enova Facilities Management Services", "city": "Tabuk, Riyadh", "country": "السعودية", "sector": "مرافق وتجزئة", "level": "stretch", "fits": false, "days": 5, "postedAr": "من 5 أيام", "url": "https://www.naukrigulf.com/hse-inspector-jobs-in-tabuk-saudi-arabia-in-enova-facilities-management-services-l-l-c-3-to-4-years-n-cd-230019-jid-181226000251", "req": "3-4 yrs advertised (profile says 2-3); NEBOSH IGC preferred; facilities and construction inspections", "needsNebosh": false}, {"title": "Health & Safety Supervisor (HSE Supervisor)", "company": "Middle East Pharmaceutical Industries Company", "city": "Al Madina Al Munawarah", "country": "السعودية", "sector": "أدوية", "level": "stretch", "fits": false, "days": 26, "postedAr": "من 4 أسابيع", "url": "https://www.naukrigulf.com/health-safety-supervisor-jobs-in-al-madina-al-munawarah-saudi-arabia-in-middle-east-pharmaceutical-industries-company-3-to-5-years-n-cd-40003123-jid-271126501066", "req": "3-5 yrs in pharmaceutical, food or similar manufacturing; OHS certification (NEBOSH IGC, OSHA or IOSH); effluent plant exposure", "needsNebosh": false}, {"title": "Safety Officer", "company": "DYNAMIX Services", "city": "Doha", "country": "قطر", "sector": "إنشاءات", "level": "stretch", "fits": false, "days": 13, "postedAr": "من 13 أيام", "url": "https://www.naukrigulf.com/safety-officer-jobs-in-doha-qatar-in-dynamix-services-1-to-3-years-n-cd-385406-jid-101226000078", "req": "1-3 yrs; NEBOSH, OSHA or ISO 45001 certificates asked; construction or manufacturing", "needsNebosh": false}];
+const META = {"updated": "2026-12-23"};
+</script>
+<script>
+const $=id=>document.getElementById(id);
+let q='', country='all', sector='all', fitOnly=false, savedOnly=false, sort='best';
+let SAVED=new Set(); try{SAVED=new Set(JSON.parse(localStorage.getItem('savedJobs')||'[]'))}catch(e){}
+function persist(){try{localStorage.setItem('savedJobs',JSON.stringify([...SAVED]))}catch(e){}}
+const COUNTRIES=[['all','الكل'],['مصر','مصر'],['السعودية','السعودية'],['الإمارات','الإمارات'],['قطر','قطر'],['الكويت','الكويت']];
+const SECTORS=[['all','الكل'],['إنشاءات','إنشاءات'],['مصنع','مصنع'],['موانئ','موانئ'],['فنادق','فنادق'],['مرافق وتجزئة','مرافق'],['نقل','نقل'],['بترول وغاز','بترول'],['أدوية','أدوية'],['كيماويات','كيماويات'],['أغذية','أغذية'],['طاقة','طاقة'],['موقع','موقع']];
+const LVL={strong:['يناسب خبرتك','fit'],caveat:['يناسب بشرط','hi'],stretch:['خبرة أعلى',''],senior:['وظيفة قيادية','']};
+const RANK={strong:0,caveat:1,stretch:2,senior:3};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function drawChips(box,items,cur,key){
+  const host=$(box);
+  host.innerHTML=items.map(([k,l])=>{
+    const n=k==='all'?JOBS.length:JOBS.filter(j=>j[key]===k).length;
+    if(k!=='all'&&n===0)return '';
+    return `<button class="chip" data-k="${k}" aria-pressed="${cur===k}">${l} <span style="opacity:.7">${n}</span></button>`;
+  }).join('');
+  host.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{
+    if(key==='country')country=b.dataset.k; else sector=b.dataset.k;
+    render();
+  });
+}
+function matches(j){
+  if(country!=='all'&&j.country!==country)return false;
+  if(sector!=='all'&&j.sector!==sector)return false;
+  if(fitOnly&&!j.fits)return false;
+  if(savedOnly&&!SAVED.has(j.url))return false;
+  if(!q)return true;
+  const hay=(j.title+' '+j.company+' '+j.city+' '+j.country+' '+j.sector).toLowerCase();
+  return q.toLowerCase().split(/\s+/).every(w=>hay.includes(w));
+}
+function order(a,b){
+  if(sort==='new')return (a.days??999)-(b.days??999);
+  if(sort==='az')return a.title.localeCompare(b.title);
+  return (RANK[a.level]-RANK[b.level]) || ((a.days??999)-(b.days??999));
+}
+function render(){
+  drawChips('chipsCountry',COUNTRIES,country,'country');
+  drawChips('chipsSector',SECTORS,sector,'sector');
+  $('fitBtn').setAttribute('aria-pressed',fitOnly);
+  $('savedBtn').setAttribute('aria-pressed',savedOnly);
+  $('savedBtn').textContent=SAVED.size?`المحفوظة (${SAVED.size})`:'المحفوظة';
+  const rows=JOBS.filter(matches).sort(order);
+  $('count').textContent=rows.length?`${rows.length} وظيفة`:'';
+  const active=(country!=='all'||sector!=='all'||fitOnly||savedOnly||q);
+  $('reset').textContent=active?'مسح الفلاتر':'';
+  $('reset').onclick=()=>{q='';country='all';sector='all';fitOnly=false;savedOnly=false;$('q').value='';render()};
+  $('list').innerHTML=rows.length?rows.map(j=>{
+    const lv=LVL[j.level]||['',''];
+    return `<a class="card" href="${esc(j.url)}" target="_blank" rel="noopener">
+      <button class="save" data-url="${esc(j.url)}" aria-pressed="${SAVED.has(j.url)}" aria-label="حفظ">${SAVED.has(j.url)?'★':'☆'}</button>
+      <div class="ct"><div>
+        <div class="jt">${esc(j.title)}</div>
+        <div class="co">${esc(j.company)}</div>
+      </div></div>
+      <div class="meta">
+        <span class="tag loc">${esc(j.city?j.city+' · ':'')}${esc(j.country)}</span>
+        <span class="tag ${lv[1]}">${lv[0]}</span>
+        ${j.sector?`<span class="tag">${esc(j.sector)}</span>`:''}
+        <span class="tag">${esc(j.postedAr)}</span>
+      </div>
+      <div class="req" dir="ltr" style="text-align:left">${esc(j.req)}</div>
+      <span class="go">قدّم ←</span>
+    </a>`}).join(''):'<div class="empty">مفيش وظايف مطابقة.<br>جرّب تمسح الفلاتر.</div>';
+  $('list').querySelectorAll('.save').forEach(b=>{
+    b.onclick=e=>{
+      e.preventDefault();e.stopPropagation();
+      const u=b.dataset.url;
+      if(SAVED.has(u))SAVED.delete(u);else SAVED.add(u);
+      persist();render();
+    };
+  });
+}
+$('q').addEventListener('input',e=>{q=e.target.value.trim();render()});
+$('sort').addEventListener('change',e=>{sort=e.target.value;render()});
+$('fitBtn').onclick=()=>{fitOnly=!fitOnly;savedOnly=false;render()};
+$('savedBtn').onclick=()=>{savedOnly=!savedOnly;fitOnly=false;render()};
+$('sub').textContent=`${JOBS.length} وظيفة · اتأكدت ${META.updated}`;
+$('foot').innerHTML=`كل وظيفة هنا اتفتحت وتأكدت إنها مفتوحة يوم ${esc(META.updated)}.<br>النجمة ⭐ بتحفظ الوظيفة على موبايلك.<br>زرار «قدّم» بيروح على الإعلان الأصلي.`;
+render();
+</script>
+</body>
+</html>
